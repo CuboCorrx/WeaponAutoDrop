@@ -1,4 +1,0 @@
-C:/steam/steamapps/common/Skyrim Special Edition/tools/skse-auto-drop-weapon/build/CMakeFiles/WeaponAutoDrop.dir
-C:/steam/steamapps/common/Skyrim Special Edition/tools/skse-auto-drop-weapon/build/CMakeFiles/INSTALL.dir
-C:/steam/steamapps/common/Skyrim Special Edition/tools/skse-auto-drop-weapon/build/CMakeFiles/ALL_BUILD.dir
-C:/steam/steamapps/common/Skyrim Special Edition/tools/skse-auto-drop-weapon/build/CMakeFiles/ZERO_CHECK.dir
