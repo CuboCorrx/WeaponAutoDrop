@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "WeaponAutoDrop.dir\\Release\\main.obj",
+            "outputs": [
+                "WeaponAutoDrop.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}

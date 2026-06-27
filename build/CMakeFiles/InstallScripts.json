@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/steam/steamapps/common/Skyrim Special Edition/tools/skse-auto-drop-weapon/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
